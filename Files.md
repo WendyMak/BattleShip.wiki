@@ -47,6 +47,11 @@ SeaGrid - Draws the ships on the grid
 
 SeaGridAdapter - Handles what needs to be redrawn on the grid
 
+Ship - Handles the ship's details
 
+ShipName - List of ship names
 
+Tile - Handles the tile's details
+
+TileView - Determines what should be shown on the tile
 
