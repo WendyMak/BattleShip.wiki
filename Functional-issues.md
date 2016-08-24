@@ -5,3 +5,5 @@
 * Spelling mistakes
 * The arrows keys make the ship disappear
 * The AI does not take a turn when you hit one of their ships, and you don't take one when they hit you
+* No credits
+* No victory screen
