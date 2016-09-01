@@ -8,6 +8,7 @@
 * No credits
 * No victory screen
 
+
 * No instructions as to how to play the game
 * No button to rotate the ship
 * No quit and back button on game graphical user interface
