@@ -7,3 +7,9 @@
 * The AI does not take a turn when you hit one of their ships, and you don't take one when they hit you
 * No credits
 * No victory screen
+
+* No instructions as to how to play the game
+* No button to rotate the ship
+* No quit and back button on game graphical user interface
+* Game won't start and ship will disappear from the screen after attempted to move the ship to an illegal position
+* High scores won't be saved to the list.
