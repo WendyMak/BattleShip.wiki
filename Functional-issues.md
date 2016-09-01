@@ -14,3 +14,4 @@
 * No quit and back button on game graphical user interface
 * Game won't start and ship will disappear from the screen after attempted to move the ship to an illegal position
 * High scores won't be saved to the list.
+* Shot counts will increase despite player can't shoot at a tile which has been shot previously
