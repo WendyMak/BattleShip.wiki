@@ -1,15 +1,15 @@
 * When placing ships, it places it 3 tiles below the intended position
 * Selecting easy, medium or hard does nothing
-* Siren.Wav is missing
-* Only displays first two letter of highscore username, when it allows 3
-* Spelling mistakes
+* Siren.Wav is missing -X
+* Only displays first two letter of high score username, when it allows 3
+* Spelling mistakes -X
 * The arrows keys make the ship disappear
 * The AI does not take a turn when you hit one of their ships, and you don't take one when they hit you
-* No credits
-* No victory screen
+* No credits -X
+* No victory screen -X
 
 
-* No instructions as to how to play the game
+* No instructions as to how to play the game -X
 * No button to rotate the ship
 * No quit and back button on game graphical user interface
 * Game won't start and ship will disappear from the screen after attempted to move the ship to an illegal position
