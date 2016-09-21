@@ -1,7 +1,7 @@
 * When placing ships, it places it 3 tiles below the intended position
 * Selecting easy, medium or hard does nothing
 * Siren.Wav is missing -X (Fixed by J)
-* Only displays first two letter of high score username, when it allows 3
+* Only displays first two letter of high score username, when it allows 3 (Fixed by J)
 * Spelling mistakes -X
 * The arrows keys make the ship disappear
 * The AI does not take a turn when you hit one of their ships, and you don't take one when they hit you
